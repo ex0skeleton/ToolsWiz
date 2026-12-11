@@ -2,7 +2,7 @@
 A responsive web tool directory, ready for GitHub Pages. No install, npm command, build step, or backend required.
 
 ## Files
-- `index.html` — page content, all eleven tool links, SEO and sharing metadata.
+- `index.html` — page content, all twelve tool links, SEO and sharing metadata.
 - `css/styles.css` — AetherGlass 3-level frosted slate and warm orange UI, responsive centered flexbox grid, and WebP background styling (`blur(7px) brightness(50%)`).
 - `js/sounds.js` — local synthesized sounds, enabled by default.
 - `js/app.js` — card interactions.
